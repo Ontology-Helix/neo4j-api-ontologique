@@ -1,0 +1,26 @@
+@prefix : <http://semanticweb.org/ontologie_marketing#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://semanticweb.org/ontologie_marketing> .
+
+<http://semanticweb.org/ontologie_marketing> rdf:type owl:Ontology .
+
+:achete rdf:type owl:ObjectProperty ;
+        rdfs:domain :Client ;
+        rdfs:range :Produit .
+
+:Campagne rdf:type owl:Class .
+
+:Client rdf:type owl:Class ;
+        owl:equivalentClass [ rdf:type owl:Restriction ;
+                              owl:onProperty :achete ;
+                              owl:someValuesFrom :Produit
+                            ] .
+
+:Produit rdf:type owl:Class .
+
+:Chaussure_Running rdf:type owl:NamedIndividual , :Produit .
+:Marie rdf:type owl:NamedIndividual , :Client ;
+       :achete :Chaussure_Running .
