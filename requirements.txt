@@ -1,0 +1,6 @@
+# Rôle : Développeur Python. Versions relevées en service sur le serveur le 2026-12-21. Neontology exige un pilote neo4j inférieur à 6.
+neontology==2.2.2
+neo4j==5.28.8
+pydantic==2.14.4
+fastapi==0.165.2
+uvicorn==0.58.0
